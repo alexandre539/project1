@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="./styles/robotrix.css">
+
+  <!-- fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Platypi:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Briem+Hand:wght@100..900&family=Platypi:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet" />
+  <link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
+
+  <!-- fonts-end -->
+
+</head>
+
+<body>
+  <!-- scroll-up -->
+  <div class="scroll-up">
+    <a href="#home" class="scroll-up-a"></a>
+
+    <svg
+      preserveAspectRatio="xMidYMid meet"
+      data-bbox="7 7 86 86"
+      xmlns="http://www.w3.org/2000/svg"
+      viewBox="7 7 86 86"
+      height="100%"
+      width="100%"
+      data-type="color"
+      role="presentation"
+      aria-hidden="true"
+      aria-label=""
+    >
+      <g fill-rule="evenodd">
+        <path
+          fill-rule="nonzero"
+          fill="red"
+          d="M93 19v62c0 6.627-5.373 12-12 12H19c-6.627 0-12-5.373-12-12V19c0-6.627 5.373-12 12-12h62c6.627 0 12 5.373 12 12z"
+          data-color="1"
+        ></path>
+        <path
+          fill-rule="nonzero"
+          fill="white"
+          d="M19 9C13.477 9 9 13.477 9 19v62c0 5.523 4.477 10 10 10h62c5.523 0 10-4.477 10-10V19c0-5.523-4.477-10-10-10H19zm0-2h62c6.627 0 12 5.373 12 12v62c0 6.627-5.373 12-12 12H19c-6.627 0-12-5.373-12-12V19c0-6.627 5.373-12 12-12z"
+          data-color="2"
+        ></path>
+        <path
+          fill="white"
+          d="M49.056 35.352L34.01 60.332A1.1 1.1 0 0 0 34.952 62h30.096a1.1 1.1 0 0 0 .942-1.668l-15.05-24.98a1.1 1.1 0 0 0-1.884 0z"
+          data-color="2"
+        ></path>
+      </g>
+    </svg>
+  </div>
+  <!-- scroll-up-end -->
+
+  <!-- burger-menu -->
+  <div class="burger-menu" id="burgerMenu">
+    <div class="b1 bm" id="b1"></div>
+    <div class="b2 bm" id="b2"></div>
+    <div class="b3 bm" id="b3"></div>
+    <button onclick="checkLogoColor()" id="Bmbutton"></button>
+  </div>
+
+  <div class="burger-menu-menu" id="burgerMenuMenu">
+    <ul>
+      <li><a href="../index.html">Home</a></li>
+      <li class="games-bm">
+        <a>Games</a>
+
+        <div class="arrow">
+          <div class="ar-1 ar" id="ar1"></div>
+          <div class="ar-2 ar" id="ar2"></div>
+        </div>
+
+        <button onclick="gamesOpen()"></button>
+        <ul class="games-ul" id="gamesUl" style="display: none">
+          <li><a href="./Kipon.html">Kipon</a></li>
+          <li><a href="./robotrix.html">Robotrix</a></li>
+          <li><a href="./Treasure.html">Treasure Box</a></li>
+        </ul>
+      </li>
+      <li><a href="./career.html">Careers</a></li>
+      <li><a href="./about.html">About</a></li>
+      <li><a href="../index.html">Contact</a></li>
+    </ul>
+  </div>
+  <!-- burger-menu-end -->
+
+  <!-- fixed -->
+  <div class="tripo-games-fixed" id="logo">
+    <a href="../index.html" style="width: 100%; height: 100%; display: flex; align-items: center; justify-content: center;">
+      <h3>Tripo Games</h3>
+    </a>
+  </div>
+  <div class="tripo-game-fixed-menu">
+    <ul class="tripo-game-fixed-menu-ul">
+      <li class="home-section-1-li"><a href="../index.html"
+          style="width: 100%; height: 100%; display: flex; align-items: center; justify-content: center;">Home</a></li>
+      <li class="hover-li">
+        <a>Games</a>
+        <div class="game-menu">
+          <ul>
+            <li><a href="./Kipon.html">Kipon</a></li>
+            <li class="home-section-1-li-2"><a href="#section-n">Robotrix</a></li>
+            <li><a href="./Treasure.html">Treasure Box</a></li>
+          </ul>
+          <div class="hoverhold"></div>
+        </div>
+      </li>
+      <li><a href="./career.html" style="width: 100%; height: 100%; display: flex; align-items: center; justify-content: center;">Careers</a></li>
+      <li><a href="./about.html" style="width: 100%; height: 100%; display: flex; align-items: center; justify-content: center;">About</a></li>
+      <li><a href="../index.html"
+          style="width: 100%; height: 100%; display: flex; align-items: center; justify-content: center;">Contact</a>
+      </li>
+    </ul>
+  </div>
+  <!-- fixed-end -->
+  <div class="dissapear" id="dissapear">
+
+  <div class="filler-1" id="section-n"></div>
+
+  <!-- section1 -->
+
+  <div class="section-1" id="home" >
+
+    <div class="bc">
+      <div class="bc1">
+        <div class="move-div-div">
+          <div class="image-div">
+            <img src="../images/download-2.webp" alt="">
+          </div>
+          <div class="text-div">
+            <h1>Robotrix</h1>
+            <p>RPG - Free</p>
+          </div>
+        </div>
+      </div>
+      <div class="bc2">
+        <p>Enjoy Tactical Combat and Secrets to Find With Robotrix.</p>
+      </div>
+      <div class="bc3">
+        <div class="move-img-1">
+          <p>I'm a paragraph. Click here to add your own text and edit me. It’s easy. Just click “Edit Text” or double
+            click me to add your own content and make changes to the font. I’m a great place for you to tell a story and
+            let your users know a little more about you.</p>
+        </div>
+      </div>
+    </div>
+
+
+    <div class="filler-2"></div>
+    <!-- section2 -->
+    <div class="section-2">
+      <p>Screenshots</p>
+      <div class="Screenshots">
+        <div class="ss1 ss">
+          <a href=""></a>
+          <img src="../images/ss1.webp" alt="">
+        </div>
+        <div class="ss2 ss">
+          <a href=""></a>
+          <img src="../images/ss2.webp" alt="">
+        </div>
+      </div>
+    </div>
+
+    <!-- revive -->
+
+    <div class="revive">
+      <div class="revives">
+        <div class="red">
+          <p class="star">★</p>
+          <div class="white">
+            <p>4.1 Rating</p>
+          </div>
+        </div>
+      </div>
+      <h1>Reviews</h1>
+    </div>
+
+    <!-- table -->
+    <div class="tables">
+      <table style="width: 90%; height: 82%; border: 1px #272443 solid;">
+        <tr>
+          <td
+            class="td1"
+            style="width: 33.3%; height: 100%; border: 1px #272443 solid; border-top: none; border-bottom: none; border-left: none;">
+            <p>
+              “I'm a testimonial. Click to edit me and add text that says something nice about you and your services.”
+            </p>
+            <h5>Wang Wai</h5>
+          </td>
+          <td style="width: 33.3%; height: 100%; border: none">
+            <p>
+              “I'm a testimonial. Click to edit me and add text that says something nice about you and your services.
+              Let your customers review you and tell their friends how great you are.”</p>
+            <h5>Jose Pablo</h5>
+          </td>
+          <td
+            class="td3"
+            style="width: 33.3%; height: 100%; border: 1px #272443 solid; border-top: none; border-bottom: none; border-right: none;">
+
+            <p>
+              “I'm a testimonial. Click to edit me and add text that says something nice about you and your services.”
+            </p>
+            <h5>Priya Gunga</h5>
+          </td>
+        </tr>
+      </table>
+    </div>
+
+    <div class="filler-3">
+      <div class="color-red">
+        <h1>Open-world playability wherever you are</h1>
+      <p>I'm a paragraph. Click here to add your own text and edit me. It’s easy. Just click “Edit Text” or double click me to add your own content and make changes to the font. I’m a great place for you to tell a story and let your users know a little more about you.</p>
+      </div>
+      
+    </div>
+
+    <!-- info -->
+<div class="info">
+  <div class="top">
+    <div class="play-now">
+       <h1>Play Now</h1>
+       <div class="download-p">
+        <a href=""><img src="./styles/images/Apple-Store.png" alt=""></a>
+        <a href=""><img src="./styles/images/Google-Play.png" alt=""></a>
+       </div>
+    </div>
+    <div class="tripo-games-notfixed">
+      <a href="../index.html" style="width: 100%; height: 100%; display: flex; align-items: center; justify-content: center;"><h3>Tripo Games</h3></a>
+    </div>
+    <h4>An Immersive Gaming Experience</h4>
+  </div>
+  <div class="middle">
+    <div class="middle-info">
+      <div class="middle-info-1 sam">
+        <h1>Contact</h1>
+        <ul>
+          <li><p>Info@mysite.com</p></li>
+          <li><p>Tel: 123-456-7890</p></li>
+          <li><p>500 Terry Francine St</p></li>
+          <li><p>San Francisco, CA 94158</p></li>
+        </ul>
+      </div>
+
+      <div class="visible-middle">
+
+        <div class="Navigation am">
+          <h1>Navigation</h1>
+        <ul>
+          <li><a href="#section3">Games</a></li>
+          <li><a href="">Careers</a></li>
+          <li><a href="">About</a></li>
+          <li><a href="">Contact</a></li>
+          <li><a href="">Privacy Policy</a></li>
+          <li><a href="">Terms & Conditions</a></li>
+        </ul>
+        </div>
+        <div class="Social am">
+          <h1>Social</h1>
+        <ul>
+          <li><a href="https://discord.com">Discord</a></li>
+          <li><a href="https://www.twitch.tv">Twitch</a></li>
+          <li><a href="https://www.facebook.com/wix">Facebook</a></li>
+          <li><a href="https://www.youtube.com/user/Wix">Youtube</a></li>
+          <li><a href="https://twitter.com/wix">Twitter</a></li>
+          <li><a href="https://www.linkedin.com/company/wix-com">LinkedIn</a></li>
+        </ul>
+        </div>
+
+      </div>
+
+      <div class="middle-info-2 sam">
+        <h1>Navigation</h1>
+        <ul>
+          <li><a href="#section3">Games</a></li>
+          <li><a href="">Careers</a></li>
+          <li><a href="">About</a></li>
+          <li><a href="">Contact</a></li>
+          <li><a href="">Privacy Policy</a></li>
+          <li><a href="">Terms & Conditions</a></li>
+        </ul>
+      </div>
+      <div class="middle-info-3 sam">
+        <h1>Social</h1>
+        <ul>
+          <li><a href="https://discord.com">Discord</a></li>
+          <li><a href="https://www.twitch.tv">Twitch</a></li>
+          <li><a href="https://www.facebook.com/wix">Facebook</a></li>
+          <li><a href="https://www.youtube.com/user/Wix">Youtube</a></li>
+          <li><a href="https://twitter.com/wix">Twitter</a></li>
+          <li><a href="https://www.linkedin.com/company/wix-com">LinkedIn</a></li>
+        </ul>
+      </div>
+      <div class="middle-info-4 sam">
+        <h1>Find Us On</h1>
+        <ul>
+          <li><a href="https://www.wix.com/templateslp/links"><img src="./styles/images/Apple-Store.png" alt=""></a></li>
+          <li><a href="https://www.wix.com/templateslp/links"><img src="./styles/images/Google-Play.png" alt="" class="img2"></a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="btom sam">
+    <p>© 2035 by Tripo. Powered and secured by Wix</p>
+  </div>
+</div>
+</div>
+
+
+
+<script src="../bm.js"></script>
+</body>
+
+</html>

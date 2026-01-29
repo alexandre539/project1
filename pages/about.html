@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./styles/about.css" />
+
+    <!-- fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Platypi:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Briem+Hand:wght@100..900&family=Platypi:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
+
+    <!-- fonts-end -->
+  </head>
+  <body>
+    <!-- burger-menu -->
+    <div class="burger-menu" id="burgerMenu">
+      <div class="b1 bm" id="b1"></div>
+      <div class="b2 bm" id="b2"></div>
+      <div class="b3 bm" id="b3"></div>
+      <button onclick="checkLogoColor()" id="Bmbutton"></button>
+    </div>
+
+    <div class="burger-menu-menu" id="burgerMenuMenu">
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li class="games-bm">
+          <a>Games</a>
+
+          <div class="arrow">
+            <div class="ar-1 ar" id="ar1"></div>
+            <div class="ar-2 ar" id="ar2"></div>
+          </div>
+
+          <button onclick="gamesOpen()"></button>
+          <ul class="games-ul" id="gamesUl" style="display: none">
+            <li><a href="./Kipon.html">Kipon</a></li>
+            <li><a href="./robotrix.html">Robotrix</a></li>
+            <li><a href="./Treasure.html">Treasure Box</a></li>
+          </ul>
+        </li>
+        <li><a href="./career.html">Careers</a></li>
+        <li><a href="./about.html">About</a></li>
+        <li><a href="../index.html">Contact</a></li>
+      </ul>
+    </div>
+    <!-- burger-menu-end -->
+
+    <!-- scroll-up -->
+    <div class="scroll-up">
+      <a href="#Section1" class="scroll-up-a"></a>
+
+      <svg
+        preserveAspectRatio="xMidYMid meet"
+        data-bbox="7 7 86 86"
+        xmlns="http://www.w3.org/2000/svg"
+        viewBox="7 7 86 86"
+        height="100%"
+        width="100%"
+        data-type="color"
+        role="presentation"
+        aria-hidden="true"
+        aria-label=""
+      >
+        <g fill-rule="evenodd">
+          <path
+            fill-rule="nonzero"
+            fill="red"
+            d="M93 19v62c0 6.627-5.373 12-12 12H19c-6.627 0-12-5.373-12-12V19c0-6.627 5.373-12 12-12h62c6.627 0 12 5.373 12 12z"
+            data-color="1"
+          ></path>
+          <path
+            fill-rule="nonzero"
+            fill="white"
+            d="M19 9C13.477 9 9 13.477 9 19v62c0 5.523 4.477 10 10 10h62c5.523 0 10-4.477 10-10V19c0-5.523-4.477-10-10-10H19zm0-2h62c6.627 0 12 5.373 12 12v62c0 6.627-5.373 12-12 12H19c-6.627 0-12-5.373-12-12V19c0-6.627 5.373-12 12-12z"
+            data-color="2"
+          ></path>
+          <path
+            fill="white"
+            d="M49.056 35.352L34.01 60.332A1.1 1.1 0 0 0 34.952 62h30.096a1.1 1.1 0 0 0 .942-1.668l-15.05-24.98a1.1 1.1 0 0 0-1.884 0z"
+            data-color="2"
+          ></path>
+        </g>
+      </svg>
+    </div>
+    <!-- scroll-up-end -->
+
+    <!-- fixed -->
+    <div class="tripo-games-fixed" id="logo">
+      <a
+        href="../index.html"
+        style="
+          width: 100%;
+          height: 100%;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+        "
+      >
+        <h3>Tripo Games</h3>
+      </a>
+    </div>
+    <div class="tripo-game-fixed-menu">
+      <ul class="tripo-game-fixed-menu-ul">
+        <li class="home-section-1-li">
+          <a
+            href="../index.html"
+            style="
+              width: 100%;
+              height: 100%;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+            "
+            >Home</a
+          >
+        </li>
+        <li class="hover-li">
+          <a>Games</a>
+          <div class="game-menu">
+            <ul>
+              <li class="home-section-1-li-1">
+                <a href="./Kipon.html">Kipon</a>
+              </li>
+              <li class="home-section-1-li-2">
+                <a href="./robotrix.html">Robotrix</a>
+              </li>
+              <li><a href="./Treasure.html">Treasure Box</a></li>
+            </ul>
+            <div class="hoverhold"></div>
+          </div>
+        </li>
+        <li><a href="./career.html" style="width: 100%; height: 100%; display: flex; align-items: center; justify-content: center;">Careers</a></li>
+        <li><a href="#Section1" style="width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; background-color: red; color: white;">About</a></li>
+        <li>
+          <a
+            href="../index.html"
+            style="
+              width: 100%;
+              height: 100%;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+            "
+            >Contact</a
+          >
+        </li>
+      </ul>
+    </div>
+    <!-- fixed-end -->
+
+    <!-- dissapear -->
+    <div class="dissapear" id="dissapear">
+      <!-- s-1 -->
+
+      <div class="section-1" id="Section1">
+        <p>We Are Tripo</p>
+        <h1>
+          We're creating the best in interactive entertainment by making games
+          that change the way people have fun.
+        </h1>
+      </div>
+
+      <!-- s-1-end -->
+      <!-- s-2 -->
+      <div class="section-2">
+        <div class="s-2-img"></div>
+        <div class="s-2-text">
+          <p>
+            I'm a paragraph. Click here to add your own text and edit me. It’s
+            easy. Just click “Edit Text” or double click me to add your own
+            content and make changes to the font. Feel free to drag and drop me
+            anywhere you like on your page. I’m a great place for you to tell a
+            story and let your users know a little more about you. <br />
+            <br />
+            This is a great space to write a long text about your company and
+            your services. You can use this space to go into a little more
+            detail about your company. Talk about your team and what services
+            you provide. Tell your visitors the story of how you came up with
+            the idea for your business and what makes you different from your
+            competitors. Make your company stand out and show your visitors who
+            you are.
+          </p>
+        </div>
+      </div>
+      <!-- s-2-end -->
+
+      <!-- s-3 -->
+      <div class="section-3">
+        <div class="color"></div>
+        <div class="up">
+          <h1>What We Are About</h1>
+          <div class="cn">
+            <div class="cn1 nc">
+              <h1>Accomplishment</h1>
+              <p>
+                I'm a paragraph. Click here to add your own text and edit me.
+                I’m a great place for you to tell a story and let your users
+                know a little more about you.
+              </p>
+            </div>
+            <div class="cn2 nc">
+              <h1>Creativity</h1>
+              <p>
+                I'm a paragraph. Click here to add your own text and edit me.
+                I’m a great place for you to tell a story and let your users
+                know a little more about you.
+              </p>
+            </div>
+          </div>
+          <div class="cn3 nc">
+            <h1>Community</h1>
+            <p>
+              I'm a paragraph. Click here to add your own text and edit me. I’m
+              a great place for you to tell a story and let your users know a
+              little more about you.
+            </p>
+          </div>
+        </div>
+        <div class="bottom">
+          <div class="mtf">
+            <div class="h1-mtf">
+              <h1>Meet the Founders</h1>
+            </div>
+            <div class="boxes-mtf">
+              <div class="founder-1 Founders" style="position: relative">
+                <div class="image-founder">
+                  <div class="hover-founder"></div>
+                  <div class="red-mtf"></div>
+                  <img
+                    src="./styles/images/founder-1.webp"
+                    alt=""
+                    class="hover-img"
+                  />
+                </div>
+
+                <p
+                  style="
+                    text-wrap: nowrap;
+                    font-size: 21px;
+                    left: 50%;
+                    transform: translateX(-50%);
+                    position: absolute;
+                    margin-top: 350px;
+                    z-index: 5;
+                    color: white;
+                  "
+                >
+                  Daisy Suarez
+                </p>
+                <p
+                  style="
+                    font-weight: 300;
+                    text-wrap: nowrap;
+                    font-size: 16px;
+                    left: 50%;
+                    transform: translateX(-50%);
+                    position: absolute;
+                    margin-top: 380px;
+                    z-index: 5;
+                    color: white;
+                  "
+                >
+                  CTO
+                </p>
+              </div>
+
+              <div class="founder-1 Founders" style="position: relative">
+                <div class="image-founder">
+                  <div class="hover-founder"></div>
+                  <div class="red-mtf"></div>
+                  <img
+                    src="./styles/images/Founders-2.webp"
+                    alt=""
+                    class="hover-img"
+                  />
+                </div>
+
+                <p
+                  style="
+                    text-wrap: nowrap;
+                    font-size: 21px;
+                    left: 50%;
+                    transform: translateX(-50%);
+                    position: absolute;
+                    margin-top: 350px;
+                    z-index: 5;
+                    color: white;
+                  "
+                >
+                  Ray Finigan
+                </p>
+                <p
+                  style="
+                    font-weight: 300;
+                    text-wrap: nowrap;
+                    font-size: 16px;
+                    left: 50%;
+                    transform: translateX(-50%);
+                    position: absolute;
+                    margin-top: 380px;
+                    z-index: 5;
+                    color: white;
+                  "
+                >
+                  Senior Game Developer
+                </p>
+              </div>
+
+              <div class="founder-1 Founders" style="position: relative">
+                <div class="image-founder">
+                  <div class="hover-founder"></div>
+                  <div class="red-mtf"></div>
+                  <img
+                    src="./styles/images/Founders-3.webp"
+                    alt=""
+                    class="hover-img"
+                  />
+                </div>
+
+                <p
+                  style="
+                    text-wrap: nowrap;
+                    font-size: 21px;
+                    left: 50%;
+                    transform: translateX(-50%);
+                    position: absolute;
+                    margin-top: 350px;
+                    z-index: 5;
+                    color: white;
+                  "
+                >
+                  Tao Deng
+                </p>
+                <p
+                  style="
+                    font-weight: 300;
+                    text-wrap: nowrap;
+                    font-size: 16px;
+                    left: 50%;
+                    transform: translateX(-50%);
+                    position: absolute;
+                    margin-top: 380px;
+                    z-index: 5;
+                    color: white;
+                  "
+                >
+                  Senior Game Designer
+                </p>
+              </div>
+
+              <div class="founder-1 Founders" style="position: relative">
+                <div class="image-founder">
+                  <div class="hover-founder"></div>
+                  <div class="red-mtf"></div>
+                  <img
+                    src="./styles/images/Founders-4.webp"
+                    alt=""
+                    class="hover-img"
+                  />
+                </div>
+
+                <p
+                  style="
+                    text-wrap: nowrap;
+                    font-size: 21px;
+                    left: 50%;
+                    transform: translateX(-50%);
+                    position: absolute;
+                    margin-top: 350px;
+                    z-index: 5;
+                    color: white;
+                  "
+                >
+                  Ben Singleton
+                </p>
+                <p
+                  style="
+                    font-weight: 300;
+                    text-wrap: nowrap;
+                    font-size: 16px;
+                    left: 50%;
+                    transform: translateX(-50%);
+                    position: absolute;
+                    margin-top: 380px;
+                    z-index: 5;
+                    color: white;
+                  "
+                >
+                  Senior Game Developer
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="gray-back"></div>
+      </div>
+
+      <!-- s-3-end -->
+
+      <!-- s-4 -->
+      <div class="section-4">
+        <div class="red-bg-s4"></div>
+        <div class="s-4-left">
+          <p style="font-size: 21px; color: white">Our Offices</p>
+          <h1 style="font-size: 50px; color: white;">
+            Our Studio in
+            San Francisco
+          </h1>
+          <p style="font-size: 18px; color: white; font-weight: 400;">
+            I'm a paragraph. Click here to add your own text and edit me. It’s
+            easy. Just click “Edit Text” or double click me to add your own
+            content and make changes to the font. I’m a great place for you to
+            tell a story and let your users know a little more about you.
+          </p>
+        </div>
+        <div class="s-4-right">
+          <div class="Work-With-You" style="padding-left: 50px; padding-right: 40px; gap: 30px; display: flex; flex-direction: column; align-items: start; justify-content: end; padding-top: 40px; padding-bottom: 60px;">
+            <img src="./styles/images/kitty.webp" alt="" style="width: 290px; position: absolute; top: 100px" class="kitty">
+            <h1 style="font-size: 21px; text-wrap: nowrap; line-height: 0;" class="work-with-you-h1">We’d Love to Work With You</h1>
+            <p style="font-size: 16px; font-weight: 400; ;">I'm a paragraph. Click here to add your own text and edit me. Let your users get to know you.</p>
+            <button class="Explore-button">Explore Opportunities</button>
+          </div>
+        </div>
+      </div>
+      <!-- s-4-end -->
+
+      <!-- info -->
+      <div class="info">
+        <div class="top">
+          <div class="tripo-games-notfixed">
+            <a
+              href="../index.html"
+              style="
+                width: 100%;
+                height: 100%;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+              "
+              ><h3>Tripo Games</h3></a
+            >
+          </div>
+          <h4>An Immersive Gaming Experience</h4>
+        </div>
+        <div class="middle">
+          <div class="middle-info">
+            <div class="middle-info-1 sam">
+              <h1>Contact</h1>
+              <ul>
+                <li><p>Info@mysite.com</p></li>
+                <li><p>Tel: 123-456-7890</p></li>
+                <li><p>500 Terry Francine St</p></li>
+                <li><p>San Francisco, CA 94158</p></li>
+              </ul>
+            </div>
+
+            <div class="visible-middle">
+              <div class="Navigation am">
+                <h1>Navigation</h1>
+                <ul>
+                  <li><a href="#section3">Games</a></li>
+                  <li><a href="">Careers</a></li>
+                  <li><a href="">About</a></li>
+                  <li><a href="">Contact</a></li>
+                  <li><a href="">Privacy Policy</a></li>
+                  <li><a href="">Terms & Conditions</a></li>
+                </ul>
+              </div>
+              <div class="Social am">
+                <h1>Social</h1>
+                <ul>
+                  <li><a href="https://discord.com">Discord</a></li>
+                  <li><a href="https://www.twitch.tv">Twitch</a></li>
+                  <li><a href="https://www.facebook.com/wix">Facebook</a></li>
+                  <li>
+                    <a href="https://www.youtube.com/user/Wix">Youtube</a>
+                  </li>
+                  <li><a href="https://twitter.com/wix">Twitter</a></li>
+                  <li>
+                    <a href="https://www.linkedin.com/company/wix-com"
+                      >LinkedIn</a
+                    >
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="middle-info-2 sam">
+              <h1>Navigation</h1>
+              <ul>
+                <li><a href="#section3">Games</a></li>
+                <li><a href="">Careers</a></li>
+                <li><a href="">About</a></li>
+                <li><a href="">Contact</a></li>
+                <li><a href="">Privacy Policy</a></li>
+                <li><a href="">Terms & Conditions</a></li>
+              </ul>
+            </div>
+            <div class="middle-info-3 sam">
+              <h1>Social</h1>
+              <ul>
+                <li><a href="https://discord.com">Discord</a></li>
+                <li><a href="https://www.twitch.tv">Twitch</a></li>
+                <li><a href="https://www.facebook.com/wix">Facebook</a></li>
+                <li><a href="https://www.youtube.com/user/Wix">Youtube</a></li>
+                <li><a href="https://twitter.com/wix">Twitter</a></li>
+                <li>
+                  <a href="https://www.linkedin.com/company/wix-com"
+                    >LinkedIn</a
+                  >
+                </li>
+              </ul>
+            </div>
+            <div class="middle-info-4 sam">
+              <h1>Find Us On</h1>
+              <ul>
+                <li>
+                  <a href="https://www.wix.com/templateslp/links"
+                    ><img src="./styles/images/Apple-Store.png" alt=""
+                  /></a>
+                </li>
+                <li>
+                  <a href="https://www.wix.com/templateslp/links"
+                    ><img
+                      src="./styles/images/Google-Play.png"
+                      alt=""
+                      class="img2"
+                  /></a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="btom sam">
+          <p>© 2035 by Tripo. Powered and secured by Wix</p>
+        </div>
+      </div>
+
+      <!-- end -->
+
+      <!-- dissapear-end -->
+    </div>
+    <script src="../bm.js"></script>
+
+  </body>
+</html>
